@@ -8,8 +8,8 @@ Si bien el código que se encuentra aquí no es de calidad profesional, sí es u
 
 Algunas ideas son:
 
-- Análisis de datos con Python para entender conceptos estadísticos, especialmente los del electivo **Probabilidad y Estadística Descriptiva e Inferencial(PYEDEI)**
-- Programas simples para desarrollar la lógica de programación con Python y C, especialmente para el electivo de **Pensamiento Computacional y Programación (PCYP)**
+- Análisis de datos con Python para entender conceptos estadísticos, especialmente los del electivo **Probabilidad y Estadística Descriptiva e Inferencial([PYEDEI](https://github.com/henzoprofe/PYEDEI))**
+- Programas simples para desarrollar la lógica de programación con Python y C, especialmente para el electivo de **Pensamiento Computacional y Programación ([PCYP](https://github.com/henzoprofe/PCYP))**
 - Proyectos de programación relacionados con la geometría, álgebra y otras áreas de las matemáticas, para hacer más visuales y prácticas las clases de matemáticas.
 
 ## Contribuciones
